@@ -1,0 +1,14 @@
+C:\Users\Asus\source\repos\LAB_2\LAB_2\bin\Debug\net8.0\LOGIC.exe
+C:\Users\Asus\source\repos\LAB_2\LAB_2\bin\Debug\net8.0\LOGIC.deps.json
+C:\Users\Asus\source\repos\LAB_2\LAB_2\bin\Debug\net8.0\LOGIC.runtimeconfig.json
+C:\Users\Asus\source\repos\LAB_2\LAB_2\bin\Debug\net8.0\LOGIC.dll
+C:\Users\Asus\source\repos\LAB_2\LAB_2\bin\Debug\net8.0\LOGIC.pdb
+C:\Users\Asus\source\repos\LAB_2\LAB_2\obj\Debug\net8.0\LOGIC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\source\repos\LAB_2\LAB_2\obj\Debug\net8.0\LOGIC.AssemblyInfoInputs.cache
+C:\Users\Asus\source\repos\LAB_2\LAB_2\obj\Debug\net8.0\LOGIC.AssemblyInfo.cs
+C:\Users\Asus\source\repos\LAB_2\LAB_2\obj\Debug\net8.0\LOGIC.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\LAB_2\LAB_2\obj\Debug\net8.0\LOGIC.dll
+C:\Users\Asus\source\repos\LAB_2\LAB_2\obj\Debug\net8.0\refint\LOGIC.dll
+C:\Users\Asus\source\repos\LAB_2\LAB_2\obj\Debug\net8.0\LOGIC.pdb
+C:\Users\Asus\source\repos\LAB_2\LAB_2\obj\Debug\net8.0\LOGIC.genruntimeconfig.cache
+C:\Users\Asus\source\repos\LAB_2\LAB_2\obj\Debug\net8.0\ref\LOGIC.dll
